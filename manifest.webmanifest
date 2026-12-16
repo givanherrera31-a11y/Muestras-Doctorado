@@ -1,0 +1,16 @@
+{
+  "name": "Muestras de campo",
+  "short_name": "Muestras",
+  "description": "Fotos, fichas, coordenadas y escala de muestras de campo, con envío a OneDrive.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5f3",
+  "theme_color": "#24342e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
